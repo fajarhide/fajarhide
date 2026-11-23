@@ -32,11 +32,10 @@ Tooling that sits between coding agents and the models they call: token accounti
 Merged pull requests in other people's repositories.
 
 <!--START_SECTION:contributions-->
-- [ahmadrosid/nakama](https://github.com/ahmadrosid/nakama) `29 merged`
-- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) `4 merged`
-- [IndopenSource/awesome-indonesia](https://github.com/IndopenSource/awesome-indonesia) `3 merged`
+- [ahmadrosid/nakama](https://github.com/ahmadrosid/nakama) `27 merged`
+- [miqdadbadjuber/luna](https://github.com/miqdadbadjuber/luna) `17 merged`
+- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) `3 merged`
 - [ipitio/backage](https://github.com/ipitio/backage) `1 merged`
-- [swegrowthid/builders](https://github.com/swegrowthid/builders) `1 merged`
 <!--END_SECTION:contributions-->
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=fajarhide&theme=dark&hide_border=true&short_numbers=true)](https://github.com/fajarhide)
